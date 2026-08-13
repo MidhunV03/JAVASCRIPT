@@ -1,0 +1,1 @@
+const email_pattern = /^[A-Za-z0-9\W]+@[a-z]+\.[a-z]{2,}/

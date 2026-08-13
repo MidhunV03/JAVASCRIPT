@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Lister</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+
+    <div class="d-flex justify-content-center align-items-center vh-100">
+        <div class="card p-3" style="width: 22rem; border: 1.5px solid #c4b5fd; border-radius: 12px;">
+            <div class="card-body">
+
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="rounded p-2" style="background-color: #f3f0ff; border: 1.5px solid #c4b5fd;">
+                        <img src="/asserts/svg/list-tasks-svgrepo-com.svg" alt="logo" style="width: 28px; height: 28px;">
+                    </div>
+                </div>
+
+                <h1 class="fw-bold text-center mb-1" style="font-size: 22px; color: #7c3aed;">Welcome back</h1>
+                <p class="text-center mb-4" style="font-size: 13px; color: #a78bfa;">Sign in to your account</p>
+
+                <form id="form">
+                    <div class="mb-3">
+                        <label for="email" class="form-label" style="font-size: 13px; color: #7c3aed;">Email or Username</label>
+                        <input name="email" id="email" required type="email" class="form-control" style="border: 1.5px solid #c4b5fd; font-size: 13px;">
+                        <span id="email_error" class="text-danger" style="font-size: 12px;"></span>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="password" class="form-label" style="font-size: 13px; color: #7c3aed;">Password</label>
+                        <input name="password" id="password" required type="password" class="form-control" style="border: 1.5px solid #c4b5fd; font-size: 13px;">
+                        <span id="password_error" class="text-danger" style="font-size: 12px;"></span>
+                    </div>
+
+                    <button type="submit" class="btn w-100 mb-3" style="background-color: #7c3aed; color: white; font-size: 14px;">Login</button>
+
+                    <p class="text-center mb-0" style="font-size: 13px; color: #a78bfa;">
+                        Don't have an account? <a id="reg-lin" href="#" style="color: #7c3aed; font-weight: 500;">Register Now</a>
+                    </p>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/script/main.js"></script>
+</body>
+</html>

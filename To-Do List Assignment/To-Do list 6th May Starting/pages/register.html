@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="card-container">
+
+        <form accept="" id="form" >
+            <h1>Welcome to Create An Account</h1>
+
+            <label for="fst_name">First Name</label>
+            <input name="fst_name" id="fst_name" required type="text">
+            <span id="name_error"></span>
+
+            <label for="lst_name">Last Name or Initial</label>
+            <input name="lst_name" id="lst_name" required type="text">
+            <span id="lst_error"></span>
+
+            <label for="password">Set Password</label>
+            <input name="password" id="password" required type="text">
+
+            <label for="cfn_password">Conform Password</label>
+            <input name="cfn_password" id="cfn_password" required type="password">
+
+            <button class="button" type="submit">Create Account</button>
+            <button class="clr_button">Clear</button>
+
+        </form>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/script/main1.js"></script>
+</body>
+</html>
